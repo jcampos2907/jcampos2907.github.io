@@ -2,16 +2,16 @@ apiVersion: v1
 entries:
   eventos-backend:
   - apiVersion: v2
-    created: "2026-12-06T07:19:22.34819328Z"
+    created: "2026-12-06T16:28:54.080288134Z"
     description: Helm chart for Eventos Laravel backend
-    digest: 31e2bd1c67e3ca9e24b526c60308b9b6627f3e8aa8fc1e378abbd42d8ca08047
+    digest: 7378ccf207383a11b781c25d3197234b41861374e23e6332f76046addac09538
     name: eventos-backend
     type: application
     urls:
     - https://jcampos2907.github.io/charts/eventos-backend-0.1.0.tgz
     version: 0.1.0
   - apiVersion: v2
-    created: "2026-12-06T07:19:22.365395857Z"
+    created: "2026-12-06T16:28:54.098265465Z"
     description: Helm chart for Eventos Laravel backend
     digest: f56abf834a280a5f4942f5f0429129d828275c6d06722f18efbe192326a82d31
     name: eventos-backend
@@ -21,9 +21,9 @@ entries:
     version: 0.1.0
   eventos-backend-nginx:
   - apiVersion: v2
-    created: "2026-12-06T07:19:22.348491532Z"
+    created: "2026-12-06T16:28:54.080576967Z"
     description: Helm chart for Eventos Laravel backend
-    digest: eef5ecdf5b49b2cacdd7cc3e4a4648c43fbafe79ead70bdd56c1aa384c1c8f13
+    digest: 49307954620315452b2bf228ce8c5ab8e12c6e86fe921c7e20b4a944205d60c6
     name: eventos-backend-nginx
     type: application
     urls:
@@ -32,7 +32,7 @@ entries:
   medusa:
   - apiVersion: v2
     appVersion: 2.8.4
-    created: "2026-12-06T07:19:22.365837828Z"
+    created: "2026-12-06T16:28:54.098704631Z"
     description: Medusa server + Redis deployment
     digest: fddab6ed41737c28c610a149d14b04e07c9e4061bf15f5b05649220da3513c1c
     name: medusa
@@ -42,10 +42,10 @@ entries:
   pihole:
   - apiVersion: v1
     appVersion: 2025.08.0
-    created: "2026-12-06T07:19:22.351722237Z"
+    created: "2026-12-06T16:28:54.085173497Z"
     description: Highly-available Pi-hole with StatefulSet, Nebula Sync, and optional
       Unbound sidecar
-    digest: 908808b3e526a70aa4557348504f22cb3bca4a5b00ec65346288d6bb147b0d14
+    digest: 97da906ce211e76f49ba004435bff8029196e6bdf19e91ab5da14694e9af30c0
     home: https://github.com/MoJo2600/pihole-kubernetes/tree/main/charts/pihole
     icon: https://wp-cdn.pi-hole.net/wp-content/uploads/2016/12/Vortex-R.png
     maintainers:
@@ -62,7 +62,7 @@ entries:
     version: 0.2.0
   - apiVersion: v1
     appVersion: 2025.08.0
-    created: "2026-12-06T07:19:22.350111087Z"
+    created: "2026-12-06T16:28:54.083276928Z"
     description: Highly-available Pi-hole with StatefulSet, Nebula Sync, and optional
       Unbound sidecar
     digest: 12795be3fa3d349dff83723482fc056f6ce1bf42ed9b46c8ba0e960874ff2347
@@ -83,11 +83,11 @@ entries:
   ravenhold:
   - apiVersion: v2
     appVersion: 0.6.0
-    created: "2026-12-06T07:19:22.358067022Z"
+    created: "2026-12-06T16:28:54.091944549Z"
     description: A Helm chart for deploying Ravenhold - the market tracker and research
       app (API, frontend, docs, analytics scheduler, RSSHub and optional IB Gateways).
       Bring your own PostgreSQL (pgvector) and Secrets.
-    digest: 137ae410fb1caf3d6df64c8bea90363d1002a8ed67d39eb5ebe646c667e44f0a
+    digest: bf85c4b92d98a26968cf99768850a8a6242d75e7448f26444e37c648879fd0b8
     maintainers:
     - name: Juan Campos
     name: ravenhold
@@ -97,7 +97,7 @@ entries:
     version: 0.8.0
   - apiVersion: v2
     appVersion: 0.6.0
-    created: "2026-12-06T07:19:22.357038156Z"
+    created: "2026-12-06T16:28:54.090317448Z"
     description: A Helm chart for deploying Ravenhold - the market tracker and research
       app (API, frontend, docs, analytics scheduler, RSSHub and optional IB Gateways).
       Bring your own PostgreSQL (pgvector) and Secrets.
@@ -111,7 +111,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: 0.6.0
-    created: "2026-12-06T07:19:22.356113567Z"
+    created: "2026-12-06T16:28:54.089147666Z"
     description: A Helm chart for deploying Ravenhold - the market tracker and research
       app (API, frontend, docs, analytics scheduler, RSSHub and optional IB Gateways).
       Bring your own PostgreSQL (pgvector) and Secrets.
@@ -125,7 +125,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: 0.4.0
-    created: "2026-12-06T07:19:22.355255864Z"
+    created: "2026-12-06T16:28:54.088195624Z"
     description: A Helm chart for deploying Ravenhold - the market tracker and research
       app (API, frontend, docs, analytics scheduler, RSSHub and optional IB Gateways).
       Bring your own PostgreSQL (pgvector) and Secrets.
@@ -139,7 +139,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: 0.3.0
-    created: "2026-12-06T07:19:22.354000584Z"
+    created: "2026-12-06T16:28:54.087344092Z"
     description: A Helm chart for deploying Ravenhold - the market tracker and research
       app (API, frontend, docs, analytics scheduler, RSSHub and optional IB Gateways).
       Bring your own PostgreSQL (pgvector) and Secrets.
@@ -153,7 +153,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 0.2.0
-    created: "2026-12-06T07:19:22.352885917Z"
+    created: "2026-12-06T16:28:54.086617505Z"
     description: A Helm chart for deploying Ravenhold - the market tracker and research
       app (API, frontend, docs, analytics scheduler, RSSHub and optional IB Gateways).
       Bring your own PostgreSQL (pgvector) and Secrets.
@@ -167,7 +167,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-06T07:19:22.352279626Z"
+    created: "2026-12-06T16:28:54.085890547Z"
     description: A Helm chart for deploying Ravenhold - the market tracker and research
       app (API, frontend, docs, analytics scheduler, RSSHub and optional IB Gateways).
       Bring your own PostgreSQL (pgvector) and Secrets.
@@ -184,10 +184,10 @@ entries:
   technitium-dns:
   - apiVersion: v2
     appVersion: 14.3.0
-    created: "2026-12-06T07:19:22.365018207Z"
+    created: "2026-12-06T16:28:54.097800299Z"
     description: A Helm chart for deploying Technitium DNS Server - an open source
       authoritative and recursive DNS server
-    digest: 076485039819ad2370c0bfab271916730cf5754936e718612f61fd456b51b326
+    digest: 33eb617a084680eb4aeaf2befca697bced39961d16567f4bc05bb13a16ff9919
     home: https://technitium.com/dns/
     icon: https://technitium.com/favicon.ico
     maintainers:
@@ -202,7 +202,7 @@ entries:
     version: 0.6.1
   - apiVersion: v2
     appVersion: 14.3.0
-    created: "2026-12-06T07:19:22.363922977Z"
+    created: "2026-12-06T16:28:54.096901388Z"
     description: A Helm chart for deploying Technitium DNS Server - an open source
       authoritative and recursive DNS server
     digest: 97ef14298171047d8574fe91a3dce2b361dc5eaede54668003b2bd23d210c6ff
@@ -220,7 +220,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: 14.3.0
-    created: "2026-12-06T07:19:22.362502875Z"
+    created: "2026-12-06T16:28:54.096010742Z"
     description: A Helm chart for deploying Technitium DNS Server - an open source
       authoritative and recursive DNS server
     digest: fd702868484fb2cae7688a2c8334f312d896c600d546c0cda5a42febe5688628
@@ -238,7 +238,7 @@ entries:
     version: 0.5.0
   - apiVersion: v2
     appVersion: 14.3.0
-    created: "2026-12-06T07:19:22.361338324Z"
+    created: "2026-12-06T16:28:54.095184527Z"
     description: A Helm chart for deploying Technitium DNS Server - an open source
       authoritative and recursive DNS server
     digest: 9c7f5e8c866762e3feb1455b7bbfab5be74b0a1f04028ffb5c5eb034dd1140ac
@@ -256,7 +256,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: 14.3.0
-    created: "2026-12-06T07:19:22.360266068Z"
+    created: "2026-12-06T16:28:54.094346429Z"
     description: A Helm chart for deploying Technitium DNS Server - an open source
       authoritative and recursive DNS server
     digest: 16a4636fa484ee77a2fb4a67a1ae136c9e638901e87e4cdce1182c27871de686
@@ -274,7 +274,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 14.3.0
-    created: "2026-12-06T07:19:22.359457367Z"
+    created: "2026-12-06T16:28:54.093555771Z"
     description: A Helm chart for deploying Technitium DNS Server - an open source
       authoritative and recursive DNS server
     digest: b5b38544f17a7383cc117782adf521c833075d98b3001949bbb8aa039c9fd392
@@ -292,7 +292,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: 14.3.0
-    created: "2026-12-06T07:19:22.358758964Z"
+    created: "2026-12-06T16:28:54.092738754Z"
     description: A Helm chart for deploying Technitium DNS Server - an open source
       authoritative and recursive DNS server
     digest: b3c9d3bcf551cdc06f8d4a77f4df86ea939e5cd5c16190c1b8b9994e1e0ad9f0
@@ -308,4 +308,4 @@ entries:
     urls:
     - https://jcampos2907.github.io/charts/technitium-dns-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-06T07:19:22.347732103Z"
+generated: "2026-12-06T16:28:54.079868524Z"
